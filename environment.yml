@@ -1,0 +1,11 @@
+name: naive-bayes-spam-filter
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+    - jupyter>=1.0.0
+    - ipython>=7.0.0
+    - notebook>=6.0.0
