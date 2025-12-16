@@ -1,5 +1,5 @@
 # Ignore all data files in this directory
-trec06c-utf8/
+# trec06c-utf8/
 
 # Ignore any cache files
 __pycache__/
